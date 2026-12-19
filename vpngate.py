@@ -74,12 +74,12 @@ DEFAULT_EDGE_HOSTS = [
     "www.people.inc:443",
     "www.gov.il:443",
     "videodelivery.net:443",
-    "www.chess.com:443",
+    "www.mediafire.com:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "www.jp.pima.gov:8443",
     "versantstore.pearson.com:8443",
     "serviceshub.samsclub.com:8443",
-    "saas.072159.xyz:8443",
+    "journeys.com:8443",
     "redis.io:8443",
 ]
 
